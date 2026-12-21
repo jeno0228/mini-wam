@@ -7,7 +7,11 @@ def check_torch():
     print("torch version     :", torch.__version__)
     print("CUDA available    :", torch.cuda.is_available())
 
-
+    if torch.cuda.is_available():
+            print("GPU 이름       :", torch.cuda.get_device_name(0))
+            print("torch의 CUDA   :", torch.version.cuda)
+    else:
+        print("[경고] GPU를 못 찾음. CPU 전용 torch가 깔렸는지 확인할 것.")
 
 def check_reacher():
     print("\n=== Reacher-v5 ===")
