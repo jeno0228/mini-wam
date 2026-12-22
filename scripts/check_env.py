@@ -1,6 +1,9 @@
+'''
+기본 세팅 확인하기
+'''
+
 import torch
 import gymnasium as gym
-
 
 def check_torch():
     print("=== PyTorch ===")
