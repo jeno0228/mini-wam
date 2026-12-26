@@ -27,3 +27,14 @@ LingBot-VA의 핵심 아이디어는 미래를 상상하고(world model), 그 �
 - 해결: 쉼표를 수정하고 `assert` 문을 추가함.
 - 발견: qvel의 표준편차가 target보다 90배 이상 커서, 정규화가 필요할 것 같음.
 - 비고: 인공지능과 자율주행 수업 과제에서 영감을 받아 scripts 폴더에서 argparse를 사용해봄.
+
+
+## 3. world model 학습
+
+- 한 것: `(s, a) -> s' - s`를 예측하는 MLP를 학습하고, baseline과 비교한다.
+- 비고: 아직 미래를 예측하는 단계는 아님. 다음 단계에서 확인할 예정
+
+## 4. open loop vs 1-step 오차 실험
+
+- 한것: 같은 test 에피소드에서, 실제로 행동을 그대로 넣고 open loop와 1-step 방식으로 예측해본다.
+- 결과: open loop이 1-step에 비해 훨씬 많은 오차가 누적되었다. 
