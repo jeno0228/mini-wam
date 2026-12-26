@@ -11,7 +11,7 @@ world action model을 공부하기 위해 만든 레파지토리.
 | 0 | 개발 환경 세팅 | 완료 |
 | 1 | 랜덤 행동 데이터 수집 + 월드모델 `(s, a) → s'` 학습, 여러 스텝 상상 시 오차 누적 확인 | 진행 중 (데이터 수집 완료) |
 | 2 | 월드모델로 행동 계획 (MPC), open-loop vs closed-loop 비교 | 예정 |
-| 3 | inverse-dynamics / flow matching / transformer | 예정 |
+| 3 | 관측에서 속도를 빼고 causal transformer로 과거 전체를 보며 다음 상태와 행동을 동시에 예측 (autoregressive) | 예정 |
 
 ## 기술 스택
 
